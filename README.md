@@ -56,7 +56,7 @@ fintrack-expense-manager/
 
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/fintrack-expense-manager.git
+git clone https://github.com/dreamagent-xyz/fintrack-expense-manager.git
 cd fintrack-expense-manager
 
 # Backend setup
